@@ -3083,8 +3083,8 @@
   "url": "https://www.youtube.com/watch?v=-qkqxYq6EpA",
   "thumb": "https://i.ytimg.com/vi/-qkqxYq6EpA/mqdefault.jpg?v=6b0ab910",
   "kind": "stream",
-  "status": "upcoming",
-  "start": "2026-11-28T12:00:00Z",
+  "status": "live",
+  "start": "2026-11-28T12:04:20Z",
   "end": null,
   "own": false,
   "source": "auto"
@@ -3098,8 +3098,8 @@
   "url": "https://www.youtube.com/watch?v=eahk4bpXsPE",
   "thumb": "https://i.ytimg.com/vi/eahk4bpXsPE/mqdefault.jpg?v=6b0a92c1",
   "kind": "stream",
-  "status": "upcoming",
-  "start": "2026-11-28T12:00:00Z",
+  "status": "live",
+  "start": "2026-11-28T12:04:25Z",
   "end": null,
   "own": false,
   "source": "auto"
