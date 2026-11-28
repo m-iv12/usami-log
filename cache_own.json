@@ -12018,11 +12018,11 @@
   "channel": "宇佐美リト / Usami Rito【にじさんじ】",
   "channel_id": "UCambvP8yxNDot4FzQc9cgiw",
   "url": "https://www.youtube.com/watch?v=istcDJTdGgc",
-  "thumb": "https://i.ytimg.com/vi/istcDJTdGgc/mqdefault.jpg?v=6b0ab8bd",
+  "thumb": "https://i.ytimg.com/vi/istcDJTdGgc/mqdefault.jpg",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-11-28T12:04:15Z",
-  "end": null,
+  "end": "2026-11-28T14:15:02Z",
   "own": true
  }
 }
