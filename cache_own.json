@@ -12032,11 +12032,11 @@
   "channel": "宇佐美リト / Usami Rito【にじさんじ】",
   "channel_id": "UCambvP8yxNDot4FzQc9cgiw",
   "url": "https://www.youtube.com/watch?v=G-MAc5XsOzo",
-  "thumb": "https://i.ytimg.com/vi/G-MAc5XsOzo/mqdefault.jpg?v=6b0c1679",
+  "thumb": "https://i.ytimg.com/vi/G-MAc5XsOzo/mqdefault.jpg",
   "kind": "stream",
-  "status": "live",
+  "status": "done",
   "start": "2026-11-29T12:31:21Z",
-  "end": null,
+  "end": "2026-11-29T15:20:43Z",
   "own": true
  }
 }
