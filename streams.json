@@ -13918,20 +13918,6 @@
   "collabs": []
  },
  {
-  "id": "uWXyG56qXc0",
-  "title": "【LoL】激浅JG代打野郎 TEAM KUZUHA→duoランク宇佐美 【叢雲カゲツ/にじさんじ】",
-  "kind": "stream",
-  "status": "live",
-  "start": "2026-12-03T12:01:41Z",
-  "end": null,
-  "url": "https://www.youtube.com/watch?v=uWXyG56qXc0",
-  "thumb": "https://i.ytimg.com/vi/uWXyG56qXc0/mqdefault.jpg?v=6b11532c",
-  "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
-  "own": false,
-  "game": "LoL",
-  "collabs": []
- },
- {
   "id": "Yw1QSVxaAnc",
   "title": "【LoL】エメラルドいきだーーーーーい【宇佐美リト/にじさんじ】",
   "kind": "stream",
@@ -13943,6 +13929,12 @@
   "channel": "宇佐美リト / Usami Rito【にじさんじ】",
   "own": true,
   "game": "LoL",
-  "collabs": []
+  "collabs": [
+   {
+    "channel": "叢雲カゲツ / Murakumo Kagetsu【にじさんじ】",
+    "title": "【LoL】激浅JG代打野郎 TEAM KUZUHA→duoランク宇佐美 【叢雲カゲツ/にじさんじ】",
+    "url": "https://www.youtube.com/watch?v=uWXyG56qXc0"
+   }
+  ]
  }
 ]
