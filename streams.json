@@ -13978,5 +13978,19 @@
   "own": true,
   "game": "LoL",
   "collabs": []
+ },
+ {
+  "id": "s9PdAS0bKxw",
+  "title": "【Potato Please】ひたすらジャガイモの皮を剥いて剥いて剥きまくる【宇佐美リト/にじさんじ】",
+  "kind": "stream",
+  "status": "upcoming",
+  "start": "2026-12-08T11:00:00Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=s9PdAS0bKxw",
+  "thumb": "https://i.ytimg.com/vi/s9PdAS0bKxw/mqdefault.jpg?v=6b17de91",
+  "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+  "own": true,
+  "game": "Potato Please",
+  "collabs": []
  }
 ]
