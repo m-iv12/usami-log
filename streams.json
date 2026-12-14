@@ -14034,5 +14034,19 @@
   "own": true,
   "game": "ゼルダの伝説 時のオカリナ",
   "collabs": []
+ },
+ {
+  "id": "Kfe7LpBi0gs",
+  "title": "【スト6】ゲリラすこーし言ってみましょう【宇佐美リト/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-14T06:38:20Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=Kfe7LpBi0gs",
+  "thumb": "https://i.ytimg.com/vi/Kfe7LpBi0gs/mqdefault.jpg?v=6b1f8e29",
+  "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+  "own": true,
+  "game": "スト6",
+  "collabs": []
  }
 ]
