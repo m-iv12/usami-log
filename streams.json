@@ -14062,5 +14062,19 @@
   "own": true,
   "game": "ゼルダの伝説 時のオカリナ",
   "collabs": []
+ },
+ {
+  "id": "2zh0YB-mKLE",
+  "title": "【VCR STORY】お初！深夜に散歩させて頂く【宇佐美リト/にじさんじ】",
+  "kind": "stream",
+  "status": "live",
+  "start": "2026-12-15T15:31:18Z",
+  "end": null,
+  "url": "https://www.youtube.com/watch?v=2zh0YB-mKLE",
+  "thumb": "https://i.ytimg.com/vi/2zh0YB-mKLE/mqdefault.jpg?v=6b215caf",
+  "channel": "宇佐美リト / Usami Rito【にじさんじ】",
+  "own": true,
+  "game": "VCR STORY",
+  "collabs": []
  }
 ]
